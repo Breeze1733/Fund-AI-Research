@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-17T18:41:17+08:00",
+  "fetched_at": "2026-12-17T22:34:44+08:00",
   "source_mode": "auto",
   "profile": {
     "core_weight": 60,
@@ -27,33 +27,33 @@
       "avg_volume": 1618023718.0833333,
       "as_of": "2026-12-17",
       "quality_score": 0.9977,
-      "source": "Yahoo Finance public chart｜价格口径:拆分调整后收盘价",
+      "source": "Yahoo Finance public chart（交叉校验未完成）｜价格口径:拆分调整后收盘价",
       "price_basis": "split_adjusted_close",
       "corporate_action_status": "none",
       "missing_policy": "gap_excluded",
-      "source_check_status": "verified"
+      "source_check_status": "source_unverified"
     },
     {
       "code": "510500",
       "name": "中证500ETF",
       "category": "宽基指数",
-      "latest_value": 6.585,
-      "total_return": 0.452359947066608,
-      "annualized_return": 0.047787369975409666,
-      "annualized_volatility": 0.2325638680241919,
-      "max_drawdown": -0.47314458813934523,
-      "calmar_ratio": 0.10099950664834798,
-      "momentum_60d": -0.14591439688715957,
-      "win_rate": 0.5103199174406605,
+      "latest_value": 6.585000038146973,
+      "total_return": 0.6635173691994756,
+      "annualized_return": 0.06573036767805496,
+      "annualized_volatility": 0.23667466676397736,
+      "max_drawdown": -0.3965452862065345,
+      "calmar_ratio": 0.1657575312692541,
+      "momentum_60d": -0.14591439616521495,
+      "win_rate": 0.5106052767718572,
       "current_aum": NaN,
-      "avg_volume": 6759312.833333333,
+      "avg_volume": 675718151.6166667,
       "as_of": "2026-12-17",
-      "quality_score": 1.0,
-      "source": "东方财富公开日线（双源校验换源）｜价格口径:拆分调整后收盘价",
+      "quality_score": 0.9977,
+      "source": "Yahoo Finance public chart（交叉校验未完成）｜价格口径:拆分调整后收盘价",
       "price_basis": "split_adjusted_close",
       "corporate_action_status": "none",
-      "missing_policy": "none",
-      "source_check_status": "switched"
+      "missing_policy": "gap_excluded",
+      "source_check_status": "source_unverified"
     },
     {
       "code": "159915",
@@ -71,33 +71,33 @@
       "avg_volume": 4393679341.083333,
       "as_of": "2026-12-17",
       "quality_score": 0.9977,
-      "source": "Yahoo Finance public chart｜价格口径:拆分调整后收盘价",
+      "source": "Yahoo Finance public chart（交叉校验未完成）｜价格口径:拆分调整后收盘价",
       "price_basis": "split_adjusted_close",
       "corporate_action_status": "none",
       "missing_policy": "gap_excluded",
-      "source_check_status": "verified"
+      "source_check_status": "source_unverified"
     },
     {
       "code": "159949",
       "name": "创业板50ETF",
       "category": "成长指数",
-      "latest_value": 1.05,
-      "total_return": 1.348993288590604,
-      "annualized_return": 0.11273558159723063,
-      "annualized_volatility": 0.33670290636730466,
-      "max_drawdown": -0.5899053627760252,
-      "calmar_ratio": 0.19110791104985084,
-      "momentum_60d": -0.32258064516129026,
-      "win_rate": 0.47007223942208465,
+      "latest_value": 1.0499999523162842,
+      "total_return": 1.3489931982032468,
+      "annualized_return": 0.11273557624141928,
+      "annualized_volatility": 0.33535244407985604,
+      "max_drawdown": -0.5899053876881551,
+      "calmar_ratio": 0.19110789390012367,
+      "momentum_60d": -0.32258065508506084,
+      "win_rate": 0.47077082255561303,
       "current_aum": NaN,
-      "avg_volume": 20571187.283333335,
+      "avg_volume": 2057118730.2,
       "as_of": "2026-12-17",
-      "quality_score": 1.0,
-      "source": "东方财富公开日线（双源校验换源）｜价格口径:拆分调整后收盘价",
+      "quality_score": 0.9977,
+      "source": "Yahoo Finance public chart（交叉校验未完成）｜价格口径:拆分调整后收盘价",
       "price_basis": "split_adjusted_close",
       "corporate_action_status": "none",
-      "missing_policy": "none",
-      "source_check_status": "switched"
+      "missing_policy": "gap_excluded",
+      "source_check_status": "source_unverified"
     },
     {
       "code": "513100",
@@ -181,11 +181,11 @@
       "avg_volume": 1254029690.0833333,
       "as_of": "2026-12-17",
       "quality_score": 0.9977,
-      "source": "Yahoo Finance public chart｜价格口径:拆分调整后收盘价",
+      "source": "Yahoo Finance public chart（交叉校验未完成）｜价格口径:拆分调整后收盘价",
       "price_basis": "split_adjusted_close",
       "corporate_action_status": "none",
       "missing_policy": "gap_excluded",
-      "source_check_status": "verified"
+      "source_check_status": "source_unverified"
     },
     {
       "code": "512480",
@@ -357,15 +357,15 @@
     },
     {
       "code": "510500",
-      "rows": 1939,
+      "rows": 1936,
       "start_date": "2018-12-19",
       "end_date": "2026-12-17",
       "duplicate_rows": 0,
-      "missing_dates": 0,
+      "missing_dates": 3,
       "invalid_values": 0,
-      "quality_score": 1.0,
+      "quality_score": 0.9977,
       "status": "通过",
-      "warnings": "无"
+      "warnings": "交易日序列缺失 3 天；已按共同交易日核对，停牌需人工确认"
     },
     {
       "code": "159915",
@@ -381,15 +381,15 @@
     },
     {
       "code": "159949",
-      "rows": 1939,
+      "rows": 1936,
       "start_date": "2018-12-19",
       "end_date": "2026-12-17",
       "duplicate_rows": 0,
-      "missing_dates": 0,
+      "missing_dates": 3,
       "invalid_values": 0,
-      "quality_score": 1.0,
+      "quality_score": 0.9977,
       "status": "通过",
-      "warnings": "无"
+      "warnings": "交易日序列缺失 3 天；已按共同交易日核对，停牌需人工确认"
     },
     {
       "code": "513100",
@@ -1007,6 +1007,16 @@
     },
     {
       "code": "513100",
+      "title": "国泰基金管理有限公司关于纳斯达克100交易型开放式指数证券投资基金二级市场交易价格溢价风险提示及临时停牌公告",
+      "publisher": "东方财富公开基金公告索引",
+      "published_at": "2026-12-18 00:00",
+      "url": "https://fund.eastmoney.com/gonggao/513100,AN202612171832835844.html",
+      "source": "eastmoney_fund_disclosure",
+      "document_type": "其他公告",
+      "evidence_level": "公开披露文件索引，需打开原文核验"
+    },
+    {
+      "code": "513100",
       "title": "国泰基金管理有限公司关于网络升级维护的通知",
       "publisher": "东方财富公开基金公告索引",
       "published_at": "2026-12-17 00:00",
@@ -1111,16 +1121,6 @@
       "publisher": "东方财富公开基金公告索引",
       "published_at": "2026-12-14 00:00",
       "url": "https://fund.eastmoney.com/gonggao/513100,AN202612131832674240.html",
-      "source": "eastmoney_fund_disclosure",
-      "document_type": "其他公告",
-      "evidence_level": "公开披露文件索引，需打开原文核验"
-    },
-    {
-      "code": "513100",
-      "title": "国泰基金管理有限公司关于旗下部分交易型开放式基金新增天风证券股份有限公司为一级交易商的公告",
-      "publisher": "东方财富公开基金公告索引",
-      "published_at": "2026-12-14 00:00",
-      "url": "https://fund.eastmoney.com/gonggao/513100,AN202612131832673312.html",
       "source": "eastmoney_fund_disclosure",
       "document_type": "其他公告",
       "evidence_level": "公开披露文件索引，需打开原文核验"
@@ -2383,15 +2383,15 @@
       "status": "红灯",
       "facts": [
         "截至 2026-12-17，最新值 6.5850；样本质量 100%。",
-        "历史累计收益 +45.2%，年化历史收益 +4.8%。",
-        "年化波动 23.3%，历史最大回撤 -47.3%。"
+        "历史累计收益 +66.4%，年化历史收益 +6.6%。",
+        "年化波动 23.7%，历史最大回撤 -39.7%。"
       ],
       "positive_evidence": [
         "行情字段完整度较高，暂未发现影响计算的质量问题。",
         "历史样本的年化收益为正，但不代表未来收益。"
       ],
       "risk_signals": [
-        "历史最大回撤达到 -47.3%，应与用户回撤阈值核对。"
+        "历史最大回撤达到 -39.7%，应与用户回撤阈值核对。"
       ],
       "verification_questions": [
         "核对基金合同、招募说明书、最新定期报告和跟踪误差口径。",
@@ -2401,7 +2401,7 @@
       ],
       "conclusion": "不碰：风险信号与数据/回撤约束叠加，先完成核查。",
       "source": "规则化基线",
-      "goal_fit": "五年十倍目标对应约 58.5% 年化收益；该标的历史样本年化收益为 +4.8%，仅作压力测试比较，不能外推未来。"
+      "goal_fit": "五年十倍目标对应约 58.5% 年化收益；该标的历史样本年化收益为 +6.6%，仅作压力测试比较，不能外推未来。"
     },
     {
       "code": "159915",
@@ -2435,7 +2435,7 @@
       "facts": [
         "截至 2026-12-17，最新值 1.0500；样本质量 100%。",
         "历史累计收益 +134.9%，年化历史收益 +11.3%。",
-        "年化波动 33.7%，历史最大回撤 -59.0%。"
+        "年化波动 33.5%，历史最大回撤 -59.0%。"
       ],
       "positive_evidence": [
         "行情字段完整度较高，暂未发现影响计算的质量问题。",
@@ -2443,7 +2443,7 @@
       ],
       "risk_signals": [
         "历史最大回撤达到 -59.0%，应与用户回撤阈值核对。",
-        "年化波动达到 33.7%，战术仓需控制仓位和交易频率。"
+        "年化波动达到 33.5%，战术仓需控制仓位和交易频率。"
       ],
       "verification_questions": [
         "核对基金合同、招募说明书、最新定期报告和跟踪误差口径。",
