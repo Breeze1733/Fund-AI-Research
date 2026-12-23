@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-23T19:02:49+08:00",
+  "fetched_at": "2026-12-23T23:07:21+08:00",
   "source_mode": "auto",
   "profile": {
     "core_weight": 60,
@@ -46,7 +46,7 @@
       "momentum_60d": -0.18318471337579612,
       "win_rate": 0.5098039215686274,
       "current_aum": NaN,
-      "avg_volume": 6898258.65,
+      "avg_volume": 6900373.9,
       "as_of": "2026-12-23",
       "quality_score": 1.0,
       "source": "东方财富公开日线（双源校验换源）｜价格口径:拆分调整后收盘价",
@@ -115,7 +115,7 @@
       "avg_volume": 1985324.6532550033,
       "as_of": "2026-12-23",
       "quality_score": 1.0,
-      "source": "演示数据（双源校验异常回退）｜演示口径",
+      "source": "演示数据（备用源不可用且主源待核实回退）｜演示口径",
       "price_basis": "demo",
       "corporate_action_status": "none",
       "missing_policy": "none",
@@ -147,23 +147,23 @@
       "code": "588000",
       "name": "科创50ETF",
       "category": "科技成长",
-      "latest_value": 0.8951273049615898,
-      "total_return": -0.08840217143982898,
-      "annualized_return": -0.011510708785175017,
-      "annualized_volatility": 0.19593639946017544,
-      "max_drawdown": -0.3795033139757581,
-      "calmar_ratio": -0.03033098358110859,
-      "momentum_60d": 0.1061279048139514,
-      "win_rate": 0.4956855225311601,
-      "current_aum": 72034624.16914591,
-      "avg_volume": 1992532.1762086682,
+      "latest_value": 1.317,
+      "total_return": -0.10102389078498297,
+      "annualized_return": -0.017307493247204486,
+      "annualized_volatility": 0.33653980549043555,
+      "max_drawdown": -0.5964071856287425,
+      "calmar_ratio": -0.029019592091196277,
+      "momentum_60d": -0.2508532423208192,
+      "win_rate": 0.47602970965563807,
+      "current_aum": NaN,
+      "avg_volume": 75895387.93333334,
       "as_of": "2026-12-23",
       "quality_score": 1.0,
-      "source": "演示数据（备用源不可用且主源待核实回退）｜演示口径",
-      "price_basis": "demo",
+      "source": "东方财富公开日线（双源校验换源）｜价格口径:拆分调整后收盘价",
+      "price_basis": "split_adjusted_close",
       "corporate_action_status": "none",
       "missing_policy": "none",
-      "source_check_status": "fallback_demo"
+      "source_check_status": "switched"
     },
     {
       "code": "512880",
@@ -181,11 +181,11 @@
       "avg_volume": 1216316831.3333333,
       "as_of": "2026-12-23",
       "quality_score": 0.9969,
-      "source": "Yahoo Finance public chart｜价格口径:拆分调整后收盘价",
+      "source": "Yahoo Finance public chart（交叉校验未完成）｜价格口径:拆分调整后收盘价",
       "price_basis": "split_adjusted_close",
       "corporate_action_status": "none",
       "missing_policy": "gap_excluded",
-      "source_check_status": "verified"
+      "source_check_status": "source_unverified"
     },
     {
       "code": "512480",
@@ -203,7 +203,7 @@
       "avg_volume": 1944587.9571946883,
       "as_of": "2026-12-23",
       "quality_score": 1.0,
-      "source": "演示数据（备用源不可用且主源待核实回退）｜演示口径",
+      "source": "演示数据（双源校验异常回退）｜演示口径",
       "price_basis": "demo",
       "corporate_action_status": "split_adjusted",
       "missing_policy": "none",
@@ -417,8 +417,8 @@
     },
     {
       "code": "588000",
-      "rows": 2087,
-      "start_date": "2018-12-25",
+      "rows": 1482,
+      "start_date": "2020-11-16",
       "end_date": "2026-12-23",
       "duplicate_rows": 0,
       "missing_dates": 0,
@@ -1007,6 +1007,16 @@
     },
     {
       "code": "513100",
+      "title": "国泰基金管理有限公司关于纳斯达克100交易型开放式指数证券投资基金二级市场交易价格溢价风险提示及临时停牌公告",
+      "publisher": "东方财富公开基金公告索引",
+      "published_at": "2026-12-24 00:00",
+      "url": "https://fund.eastmoney.com/gonggao/513100,AN202612231833050341.html",
+      "source": "eastmoney_fund_disclosure",
+      "document_type": "其他公告",
+      "evidence_level": "公开披露文件索引，需打开原文核验"
+    },
+    {
+      "code": "513100",
       "title": "国泰基金管理有限公司关于纳斯达克100交易型开放式指数证券投资基金二级市场交易价格溢价风险提示公告",
       "publisher": "东方财富公开基金公告索引",
       "published_at": "2026-12-23 00:00",
@@ -1111,16 +1121,6 @@
       "publisher": "东方财富公开基金公告索引",
       "published_at": "2026-12-17 00:00",
       "url": "https://fund.eastmoney.com/gonggao/513100,AN202612171832821387.html",
-      "source": "eastmoney_fund_disclosure",
-      "document_type": "其他公告",
-      "evidence_level": "公开披露文件索引，需打开原文核验"
-    },
-    {
-      "code": "513100",
-      "title": "国泰基金管理有限公司关于纳斯达克100交易型开放式指数证券投资基金二级市场交易价格溢价风险提示及临时停牌公告(1)",
-      "publisher": "东方财富公开基金公告索引",
-      "published_at": "2026-12-17 00:00",
-      "url": "https://fund.eastmoney.com/gonggao/513100,AN202612171832817423.html",
       "source": "eastmoney_fund_disclosure",
       "document_type": "其他公告",
       "evidence_level": "公开披露文件索引，需打开原文核验"
@@ -1847,9 +1847,19 @@
     },
     {
       "code": "512010",
+      "title": "易方达沪深300医药卫生交易型开放式指数证券投资基金更新的招募说明书",
+      "publisher": "东方财富公开基金公告索引",
+      "published_at": "2026-12-24 00:00",
+      "url": "https://fund.eastmoney.com/gonggao/512010,AN202612231833051238.html",
+      "source": "eastmoney_fund_disclosure",
+      "document_type": "招募说明书/基金合同",
+      "evidence_level": "公开披露文件索引，需打开原文核验"
+    },
+    {
+      "code": "512010",
       "title": "易方达沪深300医药卫生交易型开放式指数证券投资基金调整最小申购、赎回单位的公告",
       "publisher": "东方财富公开基金公告索引",
-      "published_at": "2026-12-23 00:00",
+      "published_at": "2026-12-24 00:00",
       "url": "https://fund.eastmoney.com/gonggao/512010,AN202612231833032435.html",
       "source": "eastmoney_fund_disclosure",
       "document_type": "其他公告",
@@ -1951,16 +1961,6 @@
       "publisher": "东方财富公开基金公告索引",
       "published_at": "2026-11-06 00:00",
       "url": "https://fund.eastmoney.com/gonggao/512010,AN202611071831519159.html",
-      "source": "eastmoney_fund_disclosure",
-      "document_type": "其他公告",
-      "evidence_level": "公开披露文件索引，需打开原文核验"
-    },
-    {
-      "code": "512010",
-      "title": "易方达基金管理有限公司关于公司旗下部分基金估值调整情况的公告",
-      "publisher": "东方财富公开基金公告索引",
-      "published_at": "2026-11-06 00:00",
-      "url": "https://fund.eastmoney.com/gonggao/512010,AN202611051831461115.html",
       "source": "eastmoney_fund_disclosure",
       "document_type": "其他公告",
       "evidence_level": "公开披露文件索引，需打开原文核验"
@@ -2510,15 +2510,16 @@
       "code": "588000",
       "status": "红灯",
       "facts": [
-        "截至 2026-12-23，最新值 0.8951；样本质量 100%。",
-        "历史累计收益 -8.8%，年化历史收益 -1.2%。",
-        "年化波动 19.6%，历史最大回撤 -38.0%。"
+        "截至 2026-12-23，最新值 1.3170；样本质量 100%。",
+        "历史累计收益 -10.1%，年化历史收益 -1.7%。",
+        "年化波动 33.7%，历史最大回撤 -59.6%。"
       ],
       "positive_evidence": [
         "行情字段完整度较高，暂未发现影响计算的质量问题。"
       ],
       "risk_signals": [
-        "历史最大回撤达到 -38.0%，应与用户回撤阈值核对。"
+        "历史最大回撤达到 -59.6%，应与用户回撤阈值核对。",
+        "年化波动达到 33.7%，战术仓需控制仓位和交易频率。"
       ],
       "verification_questions": [
         "核对基金合同、招募说明书、最新定期报告和跟踪误差口径。",
@@ -2528,7 +2529,7 @@
       ],
       "conclusion": "不碰：风险信号与数据/回撤约束叠加，先完成核查。",
       "source": "规则化基线",
-      "goal_fit": "五年十倍目标对应约 58.5% 年化收益；该标的历史样本年化收益为 -1.2%，仅作压力测试比较，不能外推未来。"
+      "goal_fit": "五年十倍目标对应约 58.5% 年化收益；该标的历史样本年化收益为 -1.7%，仅作压力测试比较，不能外推未来。"
     },
     {
       "code": "512880",
